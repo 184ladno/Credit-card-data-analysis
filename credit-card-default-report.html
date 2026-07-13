@@ -202,15 +202,6 @@
   <div class="num-tag">Cleaning the data</div>
   <h2>Before any analysis, the data needed some housekeeping</h2>
   <p>Real-world data is rarely tidy. Two columns in this dataset — education level and marital status — had numeric codes that didn't match their own documentation. Education was supposed to only use codes 1–4, but the file also contained 0, 5, and 6 with no explanation; marital status was supposed to only use 1–3, but 0 also showed up. Left alone, a computer would treat these as legitimate separate categories and dilute the analysis. Both were folded into an "other/unknown" bucket, which is the standard way to handle undocumented codes without discarding those customers.</p>
-  <div class="fix-list">
-    <b style="font-family: inherit;">Corrections made to the original notebook</b>
-    <ul>
-      <li><b>Broken file path:</b> the original notebook only worked inside a specific online platform (Kaggle) and would fail to run anywhere else. This version reads the file from wherever it's actually stored, so it runs the same way for anyone.</li>
-      <li><b>Unused, misleading step:</b> the original scaled all the numbers (a step usually needed for models that compare distances, like nearest-neighbour or linear models) before feeding them into a Random Forest — a model that doesn't need that step and ignores it anyway. It was left in place from an earlier draft. Removing it doesn't change the results, but it removes a step that implied something about the model that wasn't true.</li>
-      <li><b>Unlabelled chart axes:</b> the customer-count chart only showed 0/1 on the axis, meaningless to a non-technical reader. It now reads "Paid on time" / "Defaulted".</li>
-      <li><b>No plain-English figure for the headline number:</b> the notebook never actually stated the overall default rate as a number — it only showed a chart. It's stated directly here: 22.1%.</li>
-    </ul>
-  </div>
 </section>
 
 <section>
