@@ -40,6 +40,8 @@ Credit card defaults represent a major financial risk for banks. This project an
 - Distribution of payment status and utilization ratios
 - Feature importance from the Random Forest model
 - Model performance metrics (ROC curve, confusion matrix)
+- <img width="2000" height="1528" alt="image" src="https://github.com/user-attachments/assets/04ccdbea-5a19-4e7e-b209-0f402300a127" />
+
 
 ## 🚀 Future Improvements
 
